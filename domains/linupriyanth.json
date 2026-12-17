@@ -1,0 +1,12 @@
+
+{
+  "description": "Linu Priyanth Portfolio",
+  "repo": "https://github.com/linu31/Linupriyanth.git",
+  "owner": {
+    "username": "linu31",
+    "email": "linupriyanth418@gmail.com"
+  },
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
